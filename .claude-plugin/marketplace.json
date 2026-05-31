@@ -1,0 +1,21 @@
+{
+  "name": "apprentice-plugin-cc",
+  "owner": {
+    "name": "ulaskhankhayal"
+  },
+  "metadata": {
+    "description": "Apprentice plugin for Claude Code — delegate file edits to a local LLM (Ollama, llama.cpp, LM Studio, vLLM) while Claude orchestrates.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "apprentice",
+      "description": "Delegate coding tasks to a local LLM via any OpenAI-compatible endpoint.",
+      "version": "0.1.0",
+      "author": {
+        "name": "ulaskhankhayal"
+      },
+      "source": "./plugins/apprentice"
+    }
+  ]
+}
